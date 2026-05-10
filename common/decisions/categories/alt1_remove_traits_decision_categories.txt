@@ -1,0 +1,7 @@
+remove_traits = {
+	icon = generic_propoganda
+	
+		visible = {
+		NOT = {has_global_flag = alt_traits_hidden}
+	}
+}

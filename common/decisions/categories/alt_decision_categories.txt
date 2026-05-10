@@ -1,0 +1,8 @@
+leader_traits = {
+	icon = generic_propaganda
+
+	visible = {
+		NOT = {has_global_flag = alt_traits_hidden}
+	}
+}
+

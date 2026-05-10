@@ -1,0 +1,27 @@
+alt_category_common = {
+
+		decision_hide_traits = {
+			
+			days_re_enable = 0	
+		
+			visible = {
+				NOT = {has_global_flag = alt_traits_hidden}
+			}	
+		complete_effect = { set_global_flag = alt_traits_hidden }
+
+	}
+
+
+
+		decision_show_traits = {
+
+			days_re_enable = 0
+			
+			visible = {
+				has_global_flag = alt_traits_hidden
+			}	
+
+		complete_effect = { clr_global_flag = alt_traits_hidden }
+	
+	}
+}

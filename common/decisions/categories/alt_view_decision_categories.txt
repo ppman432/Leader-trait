@@ -1,0 +1,7 @@
+alt_category_common = {
+	icon = generic_propoganda
+	
+		visible = {
+		is_ai = no
+	}
+}
